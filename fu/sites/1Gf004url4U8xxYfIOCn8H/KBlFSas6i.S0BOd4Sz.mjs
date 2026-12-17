@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.uXsZyavj.mjs";import{n as t,t as n}from"./shared-lib.DhJkDzRq.mjs";var r,i,a,o,s=e((()=>{n(),r=e=>({robots:`noindex`,title:t(e).title||`404`,viewport:`width=1200`,breakpoints:[{hash:`1uesjik`}],elements:{}}),i=r,a=1,o={exports:{metadataVersion:{type:`variable`,annotations:{framerContractVersion:`1`}},default:{type:`variable`,annotations:{framerContractVersion:`1`}},__FramerMetadata__:{type:`variable`}}}}));export{a as i,o as n,s as r,i as t};
+//# sourceMappingURL=KBlFSas6i.S0BOd4Sz.mjs.map

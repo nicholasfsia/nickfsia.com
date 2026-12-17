@@ -1,0 +1,2 @@
+const metadata=params=>({description:"Collection of Nick's work",favicon:new URL("assets/Je22EySbNdY2QJP70CE7dt6PO4E.png",import.meta.url).href,socialImage:new URL("assets/9L5inJEeFodNWBTUTsQULjgILvg.jpg",import.meta.url).href,title:"Nick Sia's Portfolio"});export default metadata;export const metadataVersion=1;
+export const __FramerMetadata__ = {"exports":{"default":{"type":"variable","annotations":{"framerContractVersion":"1"}},"metadataVersion":{"type":"variable","annotations":{"framerContractVersion":"1"}},"__FramerMetadata__":{"type":"variable"}}}
